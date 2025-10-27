@@ -1,0 +1,23 @@
+GIMP Palette
+Name: Dot Practice Palettes (Calm GB4 / Soft 6 / Blue Silence 4)
+Columns: 6
+#
+# Calm GB4
+15 15 15  Calm_GB4_Dark
+85 85 85  Calm_GB4_MidDark
+170 170 170  Calm_GB4_MidLight
+240 240 240  Calm_GB4_Light
+#
+# Soft 6
+26 26 26  Soft6_Shadow
+69 69 69  Soft6_Dark
+114 114 114  Soft6_Mid
+166 166 166  Soft6_LightMid
+220 220 220  Soft6_Light
+255 255 255  Soft6_White
+#
+# Blue Silence 4
+15 26 31  BlueSilence_Dark
+58 90 106  BlueSilence_MidDark
+132 166 176  BlueSilence_MidLight
+226 238 241  BlueSilence_Light

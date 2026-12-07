@@ -1,0 +1,12 @@
+GIMP Palette
+Name: Calm GB8 (transparent + accent)
+Columns: 8
+#
+15 15 15  Transparent_Background
+40 40 40  DeepShadow
+85 85 85  MidDark
+136 136 136  MidTone
+170 170 170  MidLight
+240 240 240  Light
+217 107 79  Accent_Warm
+79 170 217  Accent_Cool

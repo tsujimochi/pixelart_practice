@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Calm GB8 Monochrome
+Columns: 8
+#
+15 15 15  Transparent
+30 30 30  DeepShadow
+55 55 55  Shadow
+80 80 80  MidDark
+110 110 110  Mid
+150 150 150  MidLight
+200 200 200  Light
+235 235 235  Highlight
+255 255 255  PureWhite

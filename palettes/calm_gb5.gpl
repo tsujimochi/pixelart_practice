@@ -1,0 +1,9 @@
+GIMP Palette
+Name: Calm GB5 (transparent + 4 shades)
+Columns: 5
+#
+15 15 15  Transparent_Background
+40 40 40  DeepShadow
+85 85 85  MidDark
+170 170 170  MidLight
+240 240 240  Light

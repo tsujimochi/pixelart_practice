@@ -1,0 +1,25 @@
+# Aseprite タイムラプスの中間フレーム（PNG が大量に生成されるため）
+*_timelapse/
+
+# Aseprite の自動バックアップ・一時ファイル
+*.aseprite-bak
+*.ase-bak
+*.aseprite~
+*.ase~
+~*.aseprite
+*.tmp
+*.bak
+
+# OS 生成ファイル
+Thumbs.db
+desktop.ini
+ehthumbs.db
+.DS_Store
+
+# エディタ / IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code のローカル設定
+.claude/settings.local.json
